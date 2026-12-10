@@ -40,6 +40,27 @@ const ExperienceSection = () => {
         <div className="max-w-3xl mx-auto mt-12" ref={experienceRef}>
           <div className="experience-item opacity-0 flex flex-col md:flex-row gap-6 mb-12 relative">
             <div className="flex-shrink-0 w-full md:w-32 font-medium text-portfolio-accent">
+              July 2026 – Present
+            </div>
+            <div className="flex-grow">
+              <div className="card">
+                <h3 className="text-xl font-semibold">Machine Learning Data Associate-II</h3>
+                <p className="text-portfolio-accent mb-2">Amazon · Hyderabad, Telangana, India</p>
+                <p className="text-portfolio-text-muted mb-3">
+                  Working on AI/ML data evaluation and quality assessment workflows supporting the continuous improvement of Amazon Alexa systems.
+                </p>
+                <p className="text-portfolio-text-muted mb-3">
+                  Contributing to Alexa Response Quality-7, Stepwise Voice Quality Analysis, Arena, Banyan, and Explore with Alexa through AI-generated response evaluation, voice interaction quality analysis, and workflow-based data assessment.
+                </p>
+                <p className="text-portfolio-text-muted">
+                  Assessing response accuracy, relevance, contextual understanding, and overall quality against defined guidelines; identifying quality gaps and inconsistencies; and following structured evaluation criteria to support accurate, consistent data and better conversational AI experiences.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div className="experience-item opacity-0 flex flex-col md:flex-row gap-6 mb-12 relative">
+            <div className="flex-shrink-0 w-full md:w-32 font-medium text-portfolio-accent">
               Jun–Jul 2024
             </div>
             <div className="flex-grow">
