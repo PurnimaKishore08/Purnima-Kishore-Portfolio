@@ -43,6 +43,13 @@ const ProjectCard = ({
 const ProjectsSection = () => {
   const [activeProject, setActiveProject] = useState<Project | null>(null);
   const projects: Project[] = [{
+    title: "Phishing Website Detection",
+    category: "Cybersecurity/ML",
+    description: "A machine-learning project that classifies websites as legitimate, suspicious, or phishing using URL, domain, page, and traffic features.",
+    image: "🛡️",
+    technologies: ["Python", "Machine Learning", "Streamlit"],
+    liveDemo: "https://phishing-detectorweb-6m957scqu8hzrkl35ynj5m.streamlit.app/"
+  }, {
     title: "Crime Rate Prediction",
     category: "Data Science/ML",
     description: "This project aims to analyze and forecast crime rates across various Indian states and union territories using historical crime data from 2020 to 2022. Leveraging the ARIMA (AutoRegressive Integrated Moving Average) model, it predicts future crime patterns, helping stakeholders make informed decisions.",
@@ -160,7 +167,9 @@ const ProjectsSection = () => {
                 </div>
                 
                 <p className="text-lg mb-6">
-                  {activeProject.title === "Crime Rate Prediction" ? 
+                  {activeProject.title === "Phishing Website Detection" ?
+                    "Built a machine-learning classifier to label websites as legitimate, suspicious, or phishing. The Phishing Website Detector uses 30 user-entered factors: UsingIP, LongURL, ShortURL, Symbol@, Redirecting//, PrefixSuffix-, SubDomains, HTTPS, DomainRegLen, Favicon, NonStdPort, HTTPSDomainURL, RequestURL, AnchorURL, LinksInScriptTags, ServerFormHandler, InfoEmail, AbnormalURL, WebsiteForwarding, StatusBarCust, DisableRightClick, UsingPopupWindow, IframeRedirection, AgeofDomain, DNSRecording, WebsiteTraffic, PageRank, GoogleIndex, LinksPointingToPage, and StatsReport. Each factor is encoded as 1 for Legitimate, 0 for Suspicious, or -1 for Phishing; the model uses the combined feature values to classify the website."
+                    : activeProject.title === "Crime Rate Prediction" ?
                     "This project aims to analyze and forecast crime rates across various Indian states and union territories using historical crime data from 2020 to 2022. Leveraging the ARIMA (AutoRegressive Integrated Moving Average) model, it predicts future crime patterns, helping stakeholders make informed decisions. The dashboard is built using Streamlit, providing users with an intuitive interface to upload custom CSV files, filter data by year or state, and visualize trends through interactive bar and pie charts. This tool is particularly useful for researchers, law enforcement agencies, and policy analysts. The entire solution is coded in Python and integrates key libraries like Pandas, Statsmodels, and Matplotlib. It's a great demonstration of skills in data analysis, machine learning, and frontend deployment."
                     : activeProject.title === "Tic-Tac-Toe Game" ? 
                     "Developed a web-based version of the classic two-player Tic-Tac-Toe game using core front-end technologies. The application allows two players to take turns placing their symbols (X or O) on a 3x3 grid. The game detects a win or draw condition in real-time and provides an option to restart the game. This project emphasizes clean UI, logical game flow, and JavaScript event handling. Key features include a fully interactive 3×3 game board, two-player functionality, real-time win and draw detection, game status updates and alerts, restart functionality, and responsive design for different screen sizes. The project demonstrates front-end web development skills, event handling, game state management, and building lightweight applications without frameworks - just pure HTML, CSS, and JavaScript."
